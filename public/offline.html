@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2563eb">
+    <title>Salesly - Offline</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            color: #1f2937;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 18px;
+            max-width: 380px;
+            width: 100%;
+        }
+
+        h2 {
+            color: #2563eb;
+        }
+
+        p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Salesly POS</h2>
+
+        <h3>Kamu sedang offline</h3>
+
+        <p>
+            Koneksi ke server Salesly sedang terputus.
+            Silakan periksa koneksi internet atau
+            jaringan Wi-Fi kamu.
+        </p>
+
+        <button onclick="location.reload()">
+            Coba Lagi
+        </button>
+    </div>
+</body>
+</html>
