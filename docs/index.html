@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salesly POS - Portfolio</title>
+    <meta name="description" content="Salesly POS - Aplikasi kasir berbasis Laravel untuk membantu pengelolaan bisnis.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero {
+            padding: 100px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            margin-bottom: 20px;
+        }
+
+        .hero span {
+            color: #38bdf8;
+        }
+
+        .hero p {
+            max-width: 650px;
+            margin: auto;
+            color: #cbd5e1;
+        }
+
+        .buttons {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border-radius: 8px;
+            background: #0284c7;
+        }
+
+        .btn-outline {
+            border: 1px solid #38bdf8;
+            background: transparent;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .feature {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .feature h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .tech {
+            text-align: center;
+            color: #cbd5e1;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            background: #020617;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Salesly.</div>
+    <a href="https://github.com/AnandaVillains/salesly">
+        GitHub Repository
+    </a>
+</header>
+
+<section class="hero">
+    <h1>Manage Your Business<br>With <span>Salesly POS</span></h1>
+
+    <p>
+        Salesly adalah aplikasi Point of Sale (POS)
+        berbasis Laravel yang dirancang untuk membantu
+        pengelolaan transaksi, produk, stok, dan laporan bisnis.
+    </p>
+
+    <div class="buttons">
+        <a class="btn"
+           href="https://github.com/AnandaVillains/salesly">
+           Lihat Source Code
+        </a>
+
+        <a class="btn btn-outline"
+           href="#features">
+           Jelajahi Fitur
+        </a>
+    </div>
+</section>
+
+<section id="features">
+    <h2 class="section-title">Fitur Salesly</h2>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>Dashboard</h3>
+            <p>Ringkasan informasi bisnis dan aktivitas penjualan.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Manajemen Produk</h3>
+            <p>Pengelolaan produk, kategori, dan informasi harga.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Manajemen Stok</h3>
+            <p>Membantu memantau persediaan barang.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Transaksi Kasir</h3>
+            <p>Mendukung proses transaksi penjualan.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Perhitungan HPP</h3>
+            <p>Membantu menghitung harga pokok penjualan.</p>
+        </div>
+
+        <div class="feature">
+            <h3>Laporan</h3>
+            <p>Menyediakan informasi untuk memantau aktivitas bisnis.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Teknologi</h2>
+
+    <p class="tech">
+        Laravel · PHP · MySQL · HTML · CSS · JavaScript · Bootstrap
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Salesly POS. Developed as a portfolio project.</p>
+</footer>
+
+</body>
+</html>
