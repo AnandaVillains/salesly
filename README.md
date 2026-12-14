@@ -47,5 +47,19 @@ Tambahkan tangkapan layar agar repositori lebih menarik secara visual:
 
 ### 1. Clone repositori
 ```bash
-git clone [https://github.com/USERNAME_KAMU/salesly-pos.git](https://github.com/USERNAME_KAMU/salesly-pos.git)
+git clone https://github.com/AnandaVillains/salesly-pos.git
 cd salesly-pos
+composer install
+php artisan key:generate
+npm install
+php artisan serve
+
+### 2. .env
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=salesly_db
+DB_USERNAME=root
+DB_PASSWORD=
+
